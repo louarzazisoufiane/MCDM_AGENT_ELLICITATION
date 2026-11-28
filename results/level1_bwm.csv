@@ -1,0 +1,7 @@
+code,dimension,best_to_others,others_to_worst,final_weight,rank,tier
+C4,Transaction Security and Trust,1,8,0.34453521299058837,1,Tier 1
+C1,AI Recommendation Effectiveness,3,4,0.2260366938511055,2,Tier 1
+C2,Multiple Payment Mechanisms,3,3,0.13283221893012995,3,Tier 2
+C3,Platform Usability,4,3,0.1278817314005363,4,Tier 3
+C5,Operational Management Efficiency,5,2,0.09852608613914828,5,Tier 3
+C6,Customer Service Support,8,1,0.07018805668849157,6,Tier 3
