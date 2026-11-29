@@ -1,6 +1,6 @@
 """CLI entry point.
 
-  python main.py --model deepseek-v4-pro   # DeepSeek-V4-Pro-0813
+  python main.py --model deepseek-v4-pro   
 """
 import argparse
 from pathlib import Path

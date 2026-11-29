@@ -1,8 +1,3 @@
-"""LLM access layer.
-
-  DeepSeekClient : calls the DeepSeek chat API (needs DEEPSEEK_API_KEY)
-  CachedClient : disk cache around the API client -> resumable runs and replayable responses
-"""
 from __future__ import annotations
 
 import hashlib

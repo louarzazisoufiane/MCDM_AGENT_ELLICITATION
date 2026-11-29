@@ -20,7 +20,7 @@ CONSISTENCY_INDEX = {1: 0.0, 2: 0.44, 3: 1.00, 4: 1.63, 5: 2.30, 6: 3.00, 7: 3.7
 class BWMResult:
     codes: list[str]
     weights: dict[str, float]
-    xi: float                 # optimal xi* (the paper's consistency indicator)
+    xi: float                 
     consistency_ratio: float  # xi* / CI(a_BW), a normalised alternative
 
 
